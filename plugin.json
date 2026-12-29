@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "superpowers",
+  "displayName": "Superpowers",
+  "version": "1.0.0",
+  "description": "Core Superpowers engineering workflow skills—brainstorming, TDD, systematic debugging, planning, code review, and subagent execution.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Use brainstorming to design a new feature before writing code",
+    "Use systematic-debugging to trace and fix this failing test",
+    "Use writing-plans to break this design into bite-sized TDD tasks"
+  ],
+  "author": {
+    "name": "rashidmeras",
+    "url": "https://github.com/rashidmeras"
+  },
+  "homepage": "https://github.com/rashidmeras/antigravity-superpowers",
+  "repository": "https://github.com/rashidmeras/antigravity-superpowers",
+  "license": "MIT",
+  "keywords": [
+    "superpowers",
+    "tdd",
+    "debugging",
+    "planning",
+    "code-review",
+    "skills"
+  ]
+}
